@@ -285,6 +285,13 @@ const galleryItems: GalleryItem[] = [
     title: "Community Moment",
     category: "images",
   },
+  {
+    id: "42",
+    type: "image",
+    src: visiting3,
+    title: "Community Moment",
+    category: "images",
+  },
   // Additional videos
   {
     id: "42",

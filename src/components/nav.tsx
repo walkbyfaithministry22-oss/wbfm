@@ -25,7 +25,7 @@ const NavLinks = [
     label: "Stories",
   },
   {
-    href: "#gallery",
+    href: "/gallery",
     label: "Gallery",
   },
   {
